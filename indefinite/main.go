@@ -1,3 +1,5 @@
+// Package indefinite parses a noun against the rules for English indefinite
+// articles
 package indefinite
 
 import (
@@ -9,7 +11,8 @@ import (
 
 var logger = log.NewLogger("go-indefinite-article")
 
-// All the logic below is sourced from https://github.com/tandrewnichols/indefinite
+// All the logic below is sourced from
+// https://github.com/tandrewnichols/indefinite
 // That library is released under the MIT license
 
 const (

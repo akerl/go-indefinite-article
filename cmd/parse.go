@@ -1,6 +1,7 @@
 package cmd
 
 import (
+	"errors"
 	"fmt"
 
 	"github.com/akerl/go-indefinite-article/indefinite"
@@ -20,7 +21,7 @@ func init() {
 
 func parseRunner(_ *cobra.Command, args []string) error {
 	if len(args) == 0 {
-		return fmt.Errorf("no word given. See --help for syntax")
+		return errors.New("no word given. See --help for syntax")
 	}
 	word := args[0]
 	result := indefinite.AddArticle(word)
